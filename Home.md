@@ -13,3 +13,12 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/51049245/127659402-a0a674df-cd75-4bee-a889-4d533901e44b.png">
 </p>
+
+
+# 게임 실행 화면
+
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/51049245/127659980-cde3a9fd-aa7c-4553-b894-d5d87da4f904.png">
+</p>
+
