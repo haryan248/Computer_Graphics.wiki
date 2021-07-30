@@ -11,5 +11,5 @@
 - [SHOP 주요 기능]()
 
 ## 📌프로젝트 결과
-- [결과 및 향후 계획]()
-- [참고 문헌]()
+- [결과 및 향후 계획](https://github.com/haryan248/Computer_Graphics/wiki/%EA%B2%B0%EA%B3%BC-%EB%B0%8F-%ED%96%A5%ED%9B%84-%EA%B3%84%ED%9A%8D)
+- [참고 문헌](https://github.com/haryan248/Computer_Graphics/wiki/%EC%B0%B8%EA%B3%A0-%EB%AC%B8%ED%97%8C)
