@@ -11,5 +11,5 @@
 
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/51049245/127659243-a2d23427-78b5-496a-9e15-bd052cd43f65.png">
+<img src="https://user-images.githubusercontent.com/51049245/127659402-a0a674df-cd75-4bee-a889-4d533901e44b.png">
 </p>
