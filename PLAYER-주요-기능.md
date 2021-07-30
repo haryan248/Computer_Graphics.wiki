@@ -40,8 +40,8 @@ Unity내 Input manager에 Horizontal과 Vertical을 통해 벡터를 구하고 �
 
 
 <p align="center">
-<img width="300" src="https://user-images.githubusercontent.com/51049245/127661400-6c492c39-afb7-440f-af62-52123b20954a.png">
-<img width="300" src="https://user-images.githubusercontent.com/51049245/127661614-bdc92923-e005-48ea-a6fb-993c15ccce7e.png">
+<img width="400" src="https://user-images.githubusercontent.com/51049245/127661400-6c492c39-afb7-440f-af62-52123b20954a.png">
+<img width="400" src="https://user-images.githubusercontent.com/51049245/127661614-bdc92923-e005-48ea-a6fb-993c15ccce7e.png">
 <p>
 
 * 태그가 “EnemyBullet”일 경우 적의 무기의 damage만큼 체력을 감소
