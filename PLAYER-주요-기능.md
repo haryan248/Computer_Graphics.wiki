@@ -2,7 +2,7 @@
 
 <p align="center">
 <img width="300" src="https://user-images.githubusercontent.com/51049245/127661014-4dc9eaf3-121c-4122-9e1c-3b582ebe66f0.png">
-<img width="300" src="https://user-images.githubusercontent.com/51049245/127661020-70bb5101-bfd5-4639-979a-c70c9903d4a0.png">
+<img width="400" src="https://user-images.githubusercontent.com/51049245/127661020-70bb5101-bfd5-4639-979a-c70c9903d4a0.png">
 <p>
 
 Unity내 Input manager에 Horizontal과 Vertical을 통해 벡터를 구하고 플레이어의 움직임을 구현한다. 
@@ -51,8 +51,8 @@ Unity내 Input manager에 Horizontal과 Vertical을 통해 벡터를 구하고 �
 ## ○ 상점 입장
 
 <p align="center">
-<img width="300" src="https://user-images.githubusercontent.com/51049245/127661514-8f7ddcff-aa54-4d88-b5f8-301e73d3d254.png">
-<img width="300" src="https://user-images.githubusercontent.com/51049245/127661521-b4db0bb1-be14-439f-8fac-7eb597de54fc.png">
+<img width="400" src="https://user-images.githubusercontent.com/51049245/127661514-8f7ddcff-aa54-4d88-b5f8-301e73d3d254.png">
+<img width="400" src="https://user-images.githubusercontent.com/51049245/127661521-b4db0bb1-be14-439f-8fac-7eb597de54fc.png">
 <p>
 
 Unity내 Input manager에 상호 작용 키를 추가하고, 상점에 입장할 수 있도록 한다.
